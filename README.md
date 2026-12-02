@@ -8,6 +8,7 @@ A comprehensive PostgreSQL course designed for developers transitioning from Mon
 
 | File | Description |
 |---|---|
+| [`system_design_complete_notes.md`](./system_design_complete_notes.md) | 🏗️ **System Design Mastery** — Load balancing, caching, sharding, CAP, queues, rate limiting, and 6 real-world case studies |
 | [`aws_complete_notes.md`](./aws_complete_notes.md) | ☁️ **AWS Complete Notes** — Essential services, exact price breakdowns, hidden cost traps, and real-world budgets |
 | [`meta_ads_complete_notes.md`](./meta_ads_complete_notes.md) | 📢 **Meta Ads Technical Notes** — 23 chapters covering Pixel, CAPI, bidding, targeting, and Marketing API |
 | [`n8n_complete_course.md`](./n8n_complete_course.md) | ⚡ **n8n Automation Course** — Complete localhost guide, Webhooks, Postgres/MongoDB nodes, AI agents, and 5 projects |
