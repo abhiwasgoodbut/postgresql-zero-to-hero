@@ -8,7 +8,7 @@ A comprehensive PostgreSQL course designed for developers transitioning from Mon
 
 | File | Description |
 |---|---|
-| [`seo_complete_notes.md`](./seo_complete_notes.md) | 🔍 **SEO + AEO + GEO Complete Mastery** — 16 zero-to-expert chapters covering Technical SEO, JS/Next.js SSR, Schema JSON-LD, Core Web Vitals, Backlinks, Local, pSEO, AEO (Snippets/Voice), GEO (AI Overviews/ChatGPT/Perplexity) & 90-day plan |
+| [`seo_complete_notes.md`](./seo_complete_notes.md) | 🔍 **SEO + AEO + GEO Complete Mastery** — 18 kid-simple + expert chapters covering Technical SEO, JS/Next.js SSR, Schema JSON-LD, Core Web Vitals, Backlinks, Local, pSEO, AEO/GEO, Image/Video SEO, 90-day plan & ELI5 Dictionary |
 | [`system_design_complete_notes.md`](./system_design_complete_notes.md) | 🏗️ **System Design Mastery** — 13 deep chapters (B-Trees vs LSM, Raft, Kafka, Redis Lua, Consistent Hashing) + 8 full case studies |
 | [`aws_complete_notes.md`](./aws_complete_notes.md) | ☁️ **AWS Complete Notes** — Essential services, exact price breakdowns, hidden cost traps, and real-world budgets |
 | [`meta_ads_complete_notes.md`](./meta_ads_complete_notes.md) | 📢 **Meta Ads Technical Notes** — 23 chapters covering Pixel, CAPI, bidding, targeting, and Marketing API |
